@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color:lightgoldenrodyellow;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 40px;
+  padding: 20px;
+}
+
+/* Form box */
+.contact-form {
+  background:paleturquoise;
+  padding: 30px;
+  border-radius: 10px;
+  width: 320px;
+}
+
+.contact-form h2 {
+  text-align: center;
+  color:orangered;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid lightcyan;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 10px;
+  background-color:pink;
+  color:purple
+  ;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color:lightslategrey;
+}
+
+/* Contact info */
+.contact-info {
+  max-width: 350px;
+  color:crimson;
+}
+
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+
+  </style>
+</head>
+<body>
+    <div class="contact-form">
+      <h2>Send Message</h2>
+
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject">
+        <textarea placeholder="Your Message" rows="5"></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Right: Contact Info -->
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>We are happy to serve you. Feel free to contact us anytime.</p>
+
+      <p><strong>📍 Address:</strong><br>
+        avaniyapuram bypass, Madurai, Tamil Nadu
+      </p>
+
+      <p><strong>⏰ Opening Time:</strong><br>
+        10:00 AM – 10:00 PM
+      </p>
+
+      <p><strong>📞 Phone:</strong><br>
+        +91 98765 43210
+      </p>
+
+      <p><strong>✉ Email:</strong><br>
+        flowershop@gmail.com
+       </p>
+    </div>
+  </section>
+  </body>
+  </html>
